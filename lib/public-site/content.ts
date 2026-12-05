@@ -344,21 +344,34 @@ export const operatingValues = [
   },
 ];
 
-export const leadership = [
+export type LeadershipMember = {
+  name: string;
+  role: string;
+  /** Path under /public. Leave undefined to show an initials placeholder until a photo is uploaded. */
+  image?: string;
+};
+
+export const leadership: LeadershipMember[] = [
+  // C-level
   { name: "Luis Coronel", role: "Founder & CEO", image: "/media/lead/team/luis.webp" },
-  { name: "Abigail Briones", role: "Dir. of Transformation", image: "/abigailbriones.jpeg" },
-  { name: "Cristhy T.", role: "Dir. of Legal & Compliance", image: "/cristhy.jpeg" },
-  { name: "Keily Luna", role: "Marketing", image: "/keily.jpg" },
   { name: "Antonny Porlles", role: "Co-Founder & COO", image: "/media/lead/team/antonny.webp" },
-  { name: "Jhoei Cisneros", role: "Dir. of Events", image: "/media/lead/team/jhoel.webp" },
-  { name: "Ariana Cassina", role: "Dir. of Marketing", image: "/ariana.jpg" },
-  { name: "Nikole A.", role: "Program Manager", image: "/nikole.jpg" },
+  // VPs
   { name: "Nicole Jimenez", role: "VP of Operations", image: "/media/lead/team/nicole.webp" },
+  { name: "Angela Cortes", role: "VP of Technology", image: "/media/lead/team/angela.webp" },
+  // Country directors
   { name: "Christopher Lozada", role: "Country Director, Peru", image: "/christopher.jpg" },
-  { name: "Arianna Yauri", role: "Dir. of Programs", image: "/arianna.jpg" },
+  // Executive business
+  { name: "Nikole Alvarado", role: "Executive Business Admin", image: "/nikole.jpg" },
+  // Directors
+  { name: "Arianna Yauri", role: "Dir. of Programs Mgmt", image: "/arianna.jpg" },
+  { name: "Kiara Aguirre", role: "Dir. of Strategic Growth", image: "/kiara.jpg" },
+  { name: "Cristhy Tantalean", role: "Dir. of Legal & Compliance", image: "/cristhy.jpeg" },
+  { name: "Jeremias Coronel", role: "Dir. of Programs", image: "/jeremias-coronel.jpg" },
+  { name: "Abigail Briones", role: "Dir. of Digital Transformation", image: "/abigailbriones.jpeg" },
+  { name: "Matthew Zegarra", role: "Dir. of Culture", image: "/matthew-zegarra.jpg" },
   { name: "Xiomara Landa", role: "Dir. of People", image: "/xiomara.jpg" },
-  { name: "Angela Cortes", role: "Dir. of International Exp.", image: "/media/lead/team/angela.webp" },
-  { name: "Kiara Aguirre", role: "Dir. of Communications", image: "/kiara.jpg" },
+  { name: "Jhoel Cisneros", role: "Dir. of Strategic Events & Partnerships", image: "/media/lead/team/jhoel.webp" },
+  { name: "Lizbeth Dávila", role: "Dir. of Marketing", image: "/lizbeth-davila.png"},
 ];
 
 export const chapterProcess = [

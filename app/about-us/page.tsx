@@ -171,15 +171,29 @@ export default function AboutPage() {
                           ].join(" ")}
                         >
                         <div className="size-full overflow-hidden rounded-full bg-card">
-                          <Image
-                            src={person.image}
-                            alt={person.name}
-                            width={104}
-                            height={104}
-                            sizes="(min-width: 1024px) 81px, 74px"
-                            loading="lazy"
-                            className="size-full object-cover"
-                          />
+                          {person.image ? (
+                            <Image
+                              src={person.image}
+                              alt={person.name}
+                              width={104}
+                              height={104}
+                              sizes="(min-width: 1024px) 81px, 74px"
+                              loading="lazy"
+                              className="size-full object-cover"
+                            />
+                          ) : (
+                            <div
+                              role="img"
+                              aria-label={person.name}
+                              className="flex size-full items-center justify-center font-display text-body-lg font-bold text-muted-foreground"
+                            >
+                              {person.name
+                                .split(" ")
+                                .map((part) => part[0])
+                                .slice(0, 2)
+                                .join("")}
+                            </div>
+                          )}
                         </div>
                       </div>
                       <div className="min-w-0">
